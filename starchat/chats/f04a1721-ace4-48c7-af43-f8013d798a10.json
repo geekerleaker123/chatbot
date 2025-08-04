@@ -1,0 +1,21 @@
+{
+  "session_id": "f04a1721-ace4-48c7-af43-f8013d798a10",
+  "messages": [
+    {
+      "type": "user",
+      "content": "hi",
+      "timestamp": "2025-08-03T22:29:50.836499"
+    },
+    {
+      "type": "assistant",
+      "content": "Kya... *blushes slightly, looking up at you with a soft expression* H-hi there. What's up?",
+      "timestamp": "2025-08-03T22:30:32.205131"
+    },
+    {
+      "type": "image",
+      "content": "/static/images/9303751f-61a9-4790-ac5e-8c49cb214870.png",
+      "timestamp": "2025-08-03T22:31:19.427179"
+    }
+  ],
+  "timestamp": "2025-08-03T22:31:19.427682"
+}

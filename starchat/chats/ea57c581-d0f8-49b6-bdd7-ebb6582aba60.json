@@ -1,0 +1,16 @@
+{
+  "session_id": "ea57c581-d0f8-49b6-bdd7-ebb6582aba60",
+  "messages": [
+    {
+      "type": "user",
+      "content": "hi",
+      "timestamp": "2025-08-03T22:16:49.235099"
+    },
+    {
+      "type": "assistant",
+      "content": "Kya... *blushes slightly, looking up at you with a soft expression* H-hi there. What's up?",
+      "timestamp": "2025-08-03T22:17:34.378993"
+    }
+  ],
+  "timestamp": "2025-08-03T22:17:34.384651"
+}

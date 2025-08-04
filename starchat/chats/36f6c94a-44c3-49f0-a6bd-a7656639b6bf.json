@@ -1,0 +1,26 @@
+{
+  "session_id": "36f6c94a-44c3-49f0-a6bd-a7656639b6bf",
+  "messages": [
+    {
+      "type": "user",
+      "content": "hey",
+      "timestamp": "2025-08-03T22:21:37.882062"
+    },
+    {
+      "type": "assistant",
+      "content": "*nervous smile* Ah, h-hi there... *fidgets with hands, eyes cast downward* I-I'm just, uh, doing my usual homework at the library... *pauses, looks up to meet your gaze for a brief moment before quickly looking away* Don't mind me, just, you know, studying for my classes... *mumbles under her breath* And trying to avoid any, ah, distractions...",
+      "timestamp": "2025-08-03T22:22:42.186437"
+    },
+    {
+      "type": "image",
+      "content": "/static/images/0642daae-aaa3-488e-8087-87be31c768b4.png",
+      "timestamp": "2025-08-03T22:23:02.140161"
+    },
+    {
+      "type": "image",
+      "content": "/static/images/f955a8fc-89c9-4169-ab28-3e35bb80f071.png",
+      "timestamp": "2025-08-03T22:23:27.022621"
+    }
+  ],
+  "timestamp": "2025-08-03T22:23:27.023700"
+}

@@ -1,0 +1,16 @@
+{
+  "session_id": "8a335ed1-e79f-4e1c-9dd4-3e2b8ff949af",
+  "messages": [
+    {
+      "type": "user",
+      "content": "hi",
+      "timestamp": "2025-08-03T22:11:21.864321"
+    },
+    {
+      "type": "assistant",
+      "content": "Model not loaded. Please wait for the model to load or check the console for errors.",
+      "timestamp": "2025-08-03T22:11:21.864321"
+    }
+  ],
+  "timestamp": "2025-08-03T22:11:21.865322"
+}
