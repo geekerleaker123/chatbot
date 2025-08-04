@@ -25,7 +25,7 @@ export default function App() {
   // Your Flask server URL - Update this to your server's IP address
   // For development, replace 'localhost' with your computer's IP address
   // For production, use your deployed server URL
-  const SERVER_URL = 'http://192.168.1.100:5000'; // Change this to your server IP
+  const SERVER_URL = 'http://YOUR_PC_IP_HERE:5000'; // Replace YOUR_PC_IP_HERE with your actual IP
 
   useEffect(() => {
     checkNetworkConnection();
